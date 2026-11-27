@@ -126,7 +126,6 @@ Embedding&lndexing.py        Builds the FAISS index and metadata.json
 Search_QA.py                 Streamlit chat app
 agnos_forum_posts.json       Scraped forum pages (dataset)
 vector_index/                faiss_index.idx and metadata.json
-output.pdf                   Notes and screenshots for each script
 requirements.txt             Python packages
 docs/banner.png              Banner image
 ```
