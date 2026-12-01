@@ -142,6 +142,7 @@ Search_QA.py                 Streamlit chat app
 agnos_forum_posts.json       Scraped forum pages (dataset)
 vector_index/                faiss_index.idx and metadata.json
 requirements.txt             Python packages
+.gitignore                   Files that Git does not track.
 ```
 
 The indexing script name has a lowercase `l` in place of the `I` in "Indexing": `Embedding&lndexing.py`.
@@ -197,7 +198,7 @@ This is a personal project. Open an issue to report a bug or suggest a change.
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
 
