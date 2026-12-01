@@ -142,7 +142,6 @@ Search_QA.py                 Streamlit chat app
 agnos_forum_posts.json       Scraped forum pages (dataset)
 vector_index/                faiss_index.idx and metadata.json
 requirements.txt             Python packages
-docs/banner.png              Banner image (not shown in this README)
 ```
 
 The indexing script name has a lowercase `l` in place of the `I` in "Indexing": `Embedding&lndexing.py`.
